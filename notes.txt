@@ -1,0 +1,2 @@
+This project demonstrates basic Git operations
+i modified text file
